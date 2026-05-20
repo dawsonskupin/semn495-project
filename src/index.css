@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --color-brand-blue: #378ADD;
+  --color-brand-green: #3a9c5a;
+  --color-brand-yellow: #c8a020;
+  --color-brand-red: #c84040;
+  --color-bg-navy: #0f1923;
+}
+
+@layer base {
+  body {
+    @apply bg-bg-navy text-gray-200 antialiased selection:bg-brand-blue/30;
+  }
+}
+
+.glass-card {
+  @apply bg-[#162531] border border-white/5 rounded-2xl shadow-xl;
+}
+
+.input-field {
+  @apply w-full bg-[#1c2e3d] border border-white/10 rounded-lg px-4 py-2.5 text-sm focus:border-brand-blue/50 focus:ring-1 focus:ring-brand-blue/50 outline-none transition-all placeholder:text-gray-500;
+}
+
+.label-text {
+  @apply text-[10px] font-black uppercase tracking-widest text-gray-400 mb-1.5 block;
+}
+
+.btn-primary {
+  @apply px-4 py-2 bg-brand-blue hover:bg-brand-blue/90 disabled:opacity-50 disabled:cursor-not-allowed transition-all rounded-lg text-white text-xs font-black uppercase tracking-widest shadow-lg shadow-brand-blue/20 flex items-center justify-center gap-2;
+}
+
+.section-label {
+  @apply flex items-center gap-3 py-4 border-b border-white/5 mb-6;
+}
